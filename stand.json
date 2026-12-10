@@ -1,7 +1,8 @@
 {
- "stand": 2026121010,
+ "stand": 2026121016,
  "fassung": "0.1.0 (10.12.2026)",
- "datei": "Haze-Feld-2026121010.paket",
- "groesse": 2212733,
- "sha256": "da10d321f26cb04f70e1e9c249f5e6cbe6dac153dc34718fe6402bbb97e240a9"
+ "datei": "Haze-Feld-2026121016.paket",
+ "groesse": 2216829,
+ "sha256": "a2486006f0ee22efec11de6cb1ed4bfb3a8b195b4d9ae428fe70cbd92c6b24ad",
+ "vorab": true
 }
